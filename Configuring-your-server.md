@@ -26,3 +26,7 @@ twister.ini - the main configuration file
 **linkeddomains.ini** List of domains that share the same filesystem and domain directory
 
 **twister.ini** The main configuration file. Descriptions for settings can be found in the file itself.
+
+After you have configured your server to your needs, you will be ready to start developing modules.
+
+[< Starting Twister](https://github.com/TermerMC/Twister/wiki/Starting-Twister)   |   [Developing modules >](https://github.com/TermerMC/Twister/wiki/Developing-modules)
