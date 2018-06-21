@@ -4,4 +4,4 @@ It's that simple! A warning about a missing ```slf4j``` jar is normal, as Twiste
 
 Once it has successfully started, shutdown the server by pressing CTRL+C in the console, and follow the instructions on the [Configuring your server](https://github.com/TermerMC/Twister/wiki/Configuring-your-server) page.
 
-[< Home](https://github.com/TermerMC/Twister/wiki)```   |   ```[Configuring your server >](https://github.com/TermerMC/Twister/wiki/Configuring-your-server)
+[< Home](https://github.com/TermerMC/Twister/wiki)   |   [Configuring your server >](https://github.com/TermerMC/Twister/wiki/Configuring-your-server)
