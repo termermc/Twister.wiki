@@ -30,4 +30,4 @@ twister.ini - the main configuration file
 
 After you have configured your server to your needs, you will be ready to start developing modules.
 
-[< Starting Twister](https://github.com/TermerMC/Twister/wiki/Starting-Twister)   |   [Developing modules >](https://github.com/TermerMC/Twister/wiki/Developing-modules)
+[< Starting Twister](https://github.com/TermerMC/Twister/wiki/Starting-Twister)   |   [Configuring redirects >](https://github.com/TermerMC/Twister/wiki/Configuring-redirects)
