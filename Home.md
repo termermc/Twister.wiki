@@ -6,3 +6,5 @@ Twister offers a diverse set of features for developers, as well as plenty of ou
 Twister is template oriented, allowing webpages to be rendered with a top and bottom document automatically, without any additional configuration.
 
 It is advisable that you begin by referring to the [Starting Twister](https://github.com/TermerMC/Twister/wiki/Starting-Twister) page.
+
+[Starting Twister >](https://github.com/TermerMC/Twister/wiki/Starting-Twister)
