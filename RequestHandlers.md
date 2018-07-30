@@ -1,6 +1,6 @@
 [RequestHandlers](https://termer.net/javadocs/twister/0.2/net/termer/twister/handler/RequestHandler.html) are the lifeblood of Twister, providing a way to serve pages through Modules. So instead of droning on about nonsense, let's get into it!
 
-To create a new RequestHandler, you need to make a new class that implements [RequestHandlers](https://termer.net/javadocs/twister/0.2/net/termer/twister/handler/RequestHandler.html).
+To create a new RequestHandler, you need to make a new class that implements [RequestHandler](https://termer.net/javadocs/twister/0.2/net/termer/twister/handler/RequestHandler.html).
 
 ## The ```handle``` method
 This method is executed when it's time to serve the page. It returns the content of the response. It is passed a [Request](https://static.javadoc.io/com.sparkjava/spark-core/2.7.2/spark/Request.html) and a [Response](https://static.javadoc.io/com.sparkjava/spark-core/2.7.2/spark/Response.html).
