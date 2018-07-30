@@ -18,4 +18,4 @@ instance.addRequestHandler(instance.getDefaultDomain(),
 
 Note: [getDefaultDomain](https://termer.net/javadocs/twister/0.2/net/termer/twister/Twister.html#getDefaultDomain--) returns Twister's configured default domain. You can use any domain specified in a String. Also, you can easily get the current Twister instance from anywhere by using Twister.current().
 
-[< The Module class](https://github.com/TermerMC/Twister/wiki/The-Module-class)   |   [Building your module >](https://github.com/TermerMC/Twister/wiki/Building-your-module)
+[< The Module class](https://github.com/TermerMC/Twister/wiki/The-Module-class)   |   [PreRequestHandlers >](https://github.com/TermerMC/Twister/wiki/PreRequestHandlers)
